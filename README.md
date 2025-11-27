@@ -183,3 +183,4 @@ This project is open source and available for educational purposes.
 ---
 
 **Note:** This is an educational project demonstrating AI/ML foundations in data preprocessing, exploratory data analysis, and machine learning pipeline development.
+# house-price-predictor-pipelines
